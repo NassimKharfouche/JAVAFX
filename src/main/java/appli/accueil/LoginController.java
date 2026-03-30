@@ -1,10 +1,13 @@
 package appli.accueil;
 
+import appli.StartApplication;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.scene.control.Label;
 import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
+
+import java.io.IOException;
 
 public class LoginController {
 
@@ -34,8 +37,8 @@ public class LoginController {
     }
 
     @FXML
-    void inscription(ActionEvent event) {
-
+    void inscription(ActionEvent event) throws IOException {
+        StartApplication.changeScene("accueil/Inscription");
 
     }
     @FXML

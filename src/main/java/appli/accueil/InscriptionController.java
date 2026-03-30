@@ -1,9 +1,12 @@
 package appli.accueil;
 
+import appli.StartApplication;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
+
+import java.io.IOException;
 
 public class InscriptionController {
 
@@ -24,17 +27,14 @@ public class InscriptionController {
 
     @FXML
     void inscription(ActionEvent event) {
-        String email = this.email.getText();
-
-
-
 
 
 
     }
 
     @FXML
-    void retour(ActionEvent event) {
+    void retour(ActionEvent event) throws IOException {
+        StartApplication.changeScene("accueil/Login");
 
     }
 
