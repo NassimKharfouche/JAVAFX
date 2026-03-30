@@ -28,8 +28,6 @@ public class InscriptionController {
     @FXML
     void inscription(ActionEvent event) {
 
-
-
     }
 
     @FXML
