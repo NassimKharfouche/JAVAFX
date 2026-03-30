@@ -38,7 +38,7 @@ public class LoginController {
 
     @FXML
     void inscription(ActionEvent event) throws IOException {
-        StartApplication.changeScene("accueil/Inscription");
+        StartApplication.changeScene("accueil/Inscription.fxml");
 
     }
     @FXML
