@@ -7,25 +7,25 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
-<AnchorPane prefHeight="466.0" prefWidth="283.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="appli.accueil.InscriptionController">
+<AnchorPane prefHeight="466.0" prefWidth="283.0" style="-fx-background-color: #605aaa;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="appli.accueil.InscriptionController">
    <children>
-      <Label layoutX="98.0" layoutY="14.0" prefHeight="25.0" prefWidth="88.0" text="Inscription">
+      <Label layoutX="98.0" layoutY="14.0" prefHeight="25.0" prefWidth="88.0" text="Inscription" textFill="WHITE">
          <font>
             <Font size="19.0" />
          </font>
       </Label>
-      <Label layoutX="128.0" layoutY="60.0" text="Nom" />
-      <Label layoutX="127.0" layoutY="118.0" text="Prenom" />
-      <Label layoutX="127.0" layoutY="179.0" prefHeight="17.0" prefWidth="29.0" text="Email" />
-      <Label layoutX="106.0" layoutY="224.0" text="Mot de passe" />
-      <Label layoutX="113.0" layoutY="274.0" text="Confirmation" />
+      <Label layoutX="128.0" layoutY="60.0" text="Nom" textFill="WHITE" />
+    <Label layoutX="127.0" layoutY="118.0" text="Prenom" textFill="WHITE" />
+      <Label layoutX="127.0" layoutY="179.0" prefHeight="17.0" prefWidth="29.0" text="Email" textFill="WHITE" />
+      <Label layoutX="106.0" layoutY="224.0" text="Mot de passe" textFill="WHITE" />
+      <Label layoutX="113.0" layoutY="274.0" text="Confirmation" textFill="WHITE" />
       <PasswordField fx:id="mdp" layoutX="73.0" layoutY="249.0" />
       <TextField fx:id="nom" layoutX="73.0" layoutY="84.0" />
       <TextField fx:id="prenom" layoutX="73.0" layoutY="144.0" />
       <TextField fx:id="email" layoutX="73.0" layoutY="196.0" />
       <PasswordField fx:id="mdpconfirmation" layoutX="73.0" layoutY="300.0" />
-      <Button layoutX="105.0" layoutY="346.0" mnemonicParsing="false" onAction="#inscription" text="Inscription" />
-      <Button layoutX="115.0" layoutY="380.0" mnemonicParsing="false" onAction="#retour" text="Retour" />
+      <Button layoutX="106.0" layoutY="369.0" mnemonicParsing="false" onAction="#inscription" text="Inscription" />
+      <Button layoutX="115.0" layoutY="413.0" mnemonicParsing="false" onAction="#retour" text="Retour" />
+      <Label fx:id="labbelerreur" layoutX="68.0" layoutY="336.0" prefHeight="17.0" prefWidth="175.0" textFill="#f2f2f2" />
    </children>
 </AnchorPane>
