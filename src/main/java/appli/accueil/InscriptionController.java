@@ -6,6 +6,8 @@ import javafx.fxml.FXML;
 import javafx.scene.control.Label;
 import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
+import model.Utilisateur;
+import repository.UtilisateurRepository;
 
 import java.io.IOException;
 
@@ -48,9 +50,13 @@ public class InscriptionController {
             labbelerreur.setText("Veuillez confirmer le mot de passe");
         } else {
             labbelerreur.setText("Vous êtes connecté");
+            UtilisateurRepository  repository = new UtilisateurRepository();
+            Utilisateur utilisateur = new Utilisateur(nom.getText(),prenom.getText(),email.getText(),mdp.getText(),"user");
+            repository.ajouterUtilisateur(utilisateur);
         }
 
     }
+
 
     @FXML
     void retour(ActionEvent event) throws IOException {

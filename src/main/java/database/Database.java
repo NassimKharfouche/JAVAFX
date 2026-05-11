@@ -11,6 +11,7 @@ public class Database {
     private static final String MOT_DE_PASSE = "";
 
     private static String getUrl() {
+
         return "jdbc:mysql://" + SERVEUR + "/" + NOM_BDD + "?serverTimezone=UTC";
     }
 
